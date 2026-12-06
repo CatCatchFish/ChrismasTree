@@ -1,0 +1,9 @@
+{
+  "name": "christmas-tree",
+  "installCommand": "",
+  "buildCommand": "",
+  "assets": {
+    "directory": "./",
+    "htmlHandling": "autoTrailingSlash"
+  }
+}
